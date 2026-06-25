@@ -1,0 +1,18 @@
+workflows:
+  android-workflow:
+    name: Android Binary Build
+    max_build_duration: 60
+    instance_type: mac_mini_m1
+    environment:
+      android_ndk: latest
+      java_version: 17
+    triggering:
+      events:
+        - push
+    scripts:
+      - name: Build Android APK
+        script: |
+          chmod +x gradlew
+          ./gradlew assembleDebug
+    artifacts:
+      - app/build/outputs/apk/**/*.apk
