@@ -1,0 +1,6 @@
+{
+  "name": "طبيب الزائر",
+  "description": "تطبيق طبيب الزائر لربط المرضى بالأطباء للحصول على استشارات منزلية وتتبع مباشر ودفع آمن",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
